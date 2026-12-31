@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankit Neupane | Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Ankit<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-content">
+      <p class="hello">Hello, I'm</p>
+      <h1>Ankit Neupane</h1>
+      <h2>I design <span id="typed"></span><span class="cursor">|</span></h2>
+      <p>I turn ideas into clear, colourful visuals that help brands get noticed.</p>
+      <div class="buttons">
+        <a href="#work" class="btn primary">View My Work</a>
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://instagram.com/your-username" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:neupanaeankit@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://wa.me/9779812394552" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section reveal">
+    <h3>About Me</h3>
+    <div class="about">
+      <div class="avatar">AN</div>
+      <div>
+        <p>I am a graphic designer who enjoys simple, bold and meaningful design. I work on branding, social media posts and print material.</p>
+        <ul class="tools">
+          <li>Photoshop</li>
+          <li>Illustrator</li>
+          <li>Figma</li>
+          <li>Canva</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section reveal">
+    <h3>Services</h3>
+    <div class="grid">
+      <article class="card"><i class="fa-solid fa-pen-nib"></i><h4>Logo and Branding</h4><p>Logos, colour palettes and brand guidelines.</p></article>
+      <article class="card"><i class="fa-solid fa-hashtag"></i><h4>Social Media Design</h4><p>Posts, stories, banners and thumbnails.</p></article>
+      <article class="card"><i class="fa-solid fa-print"></i><h4>Print Design</h4><p>Posters, flyers, business cards and brochures.</p></article>
+      <article class="card"><i class="fa-solid fa-object-group"></i><h4>UI Design</h4><p>Clean layouts for websites and mobile apps.</p></article>
+    </div>
+  </section>
+
+  <section id="work" class="section reveal">
+    <h3>My Work</h3>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="branding">Branding</button>
+      <button class="filter" data-filter="poster">Posters</button>
+      <button class="filter" data-filter="social">Social Media</button>
+    </div>
+    <!-- Sample projects. To use your own image, add <img src="images/name.jpg" alt="..."> inside .art -->
+    <div class="grid gallery">
+      <button class="project" data-category="branding"><span class="art a1">Aa</span><span class="title">Coffee Shop Identity</span></button>
+      <button class="project" data-category="poster"><span class="art a2">&#9679;&#9650;</span><span class="title">Music Night Poster</span></button>
+      <button class="project" data-category="social"><span class="art a3">#</span><span class="title">Festival Post Series</span></button>
+      <button class="project" data-category="branding"><span class="art a4">&#10022;</span><span class="title">Boutique Logo</span></button>
+      <button class="project" data-category="poster"><span class="art a5">&#9632;</span><span class="title">Art Exhibition Poster</span></button>
+      <button class="project" data-category="social"><span class="art a6">&#9829;</span><span class="title">Food Page Campaign</span></button>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <h3>Contact Me</h3>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your name" aria-label="Your name" required>
+      <textarea id="message" rows="5" placeholder="Tell me about your project" aria-label="Your message" required></textarea>
+      <div class="buttons">
+        <button type="submit" class="btn primary" value="email"><i class="fa-solid fa-envelope"></i> Send by Email</button>
+        <button type="submit" class="btn" value="whatsapp"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Ankit Neupane. All rights reserved.</p>
+  </footer>
+
+  <dialog id="preview">
+    <button class="close" aria-label="Close">&times;</button>
+    <div id="preview-art"></div>
+    <h4 id="preview-title"></h4>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
